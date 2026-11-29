@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mods - MineWiki</title>
+</head>
+<body background="midias/background.png">
+    <table align="middle" width="640" style="margin-top: 100px;">
+        <tr>
+            <a href="index.html"><img align="middle" src="midias/MineWiki (1).png"></a>     
+        </tr>
+    </table>
+    <div style="padding: 10px;">
+    <img align="right" src="midias/ftodosmods.png" width="700">
+     <img align="middle" src="midias/modsft.png">
+     <br/><br/><br/><br/><br/>
+     <table align="left" border="1" width="900">
+        <tr>
+            <td bgcolor="#E4E4E4">Os mods (abreviação de modificações) são o que mantêm o Minecraft vivo e infinito há mais de uma década. Eles são alterações criadas pela comunidade que podem mudar desde um simples detalhe visual até transformar o jogo em um simulador de engenharia complexo ou um RPG de fantasia.</td>
+        </tr>
+    </table>
+    <br/><br/><br/><br/>
+    <h1>Tipos de Mods</h1>
+    <table align="left" border="1" width="900">
+        <tr>
+            <td bgcolor="#E4E4E4">• <b>Mods de Conteúdo (Expansão):</b> Adicionam novos biomas, dimensões, mobs e itens.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">Exemplos clássicos: <b>The Twilight Forest</b> (nova dimensão), <b>Alex's Mobs</b> (centenas de animais novos) e <b>Biomes O' Plenty.</b></td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">• <b>Mods Técnicos e de Automação:</b> Focados em máquinas, energia e processos industriais.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">Exemplo: <b>Create</b> (usa engrenagens e física real, o que é ótimo para quem gosta de lógica e matemática) ou <b>Applied Energistics 2.</b></td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">• <b>Mods de Otimização (Performance):</b> Essenciais para fazer o jogo rodar melhor em qualquer PC.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">Exemplos: <b>Sodium</b>, <b>Lithium</b> e <b>Phosphor</b> (substituem o motor gráfico e lógico original por algo muito mais leve).</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">• <b>Qualidade de Vida (QoL):</b> Mudanças sutis que facilitam a jogabilidade.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">Exemplo: <b>JEI (Just Enough Items)</b>, que mostra todas as receitas de crafting na tela.</td>
+        </tr>
+    </table>
+    <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+    <p>---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</p>
+    <br/><br/><br/><br/><br/><br/>
+    <img align="right" src="midias/ftodosmods2.png" width="700">
+    <h1>Mod Loaders: A Base de Tudo</h1>
+    <table align="left" border="1" width="900">
+    <tr>
+        <td bgcolor="#E4E4E4">Os <b>Mod Loaders</b> são, na verdade, o "sistema operacional" dentro do Minecraft. Sem eles, o jogo é uma caixa fechada que só entende o código original da Mojang. Eles funcionam injetando novos comportamentos diretamente na <b>Java Virtual Machine (JVM)</b> enquanto o jogo carrega, permitindo que o código de terceiros "converse" com o motor do jogo.</td>
+    </tr>
+    <tr>
+        <td bgcolor="#E4E4E4">Aqui estão os detalhes fundamentais para entender como cada um opera:</td>
+    </tr>
+    <table align="left" border="1" width="900">
+        <tr>
+            <td bgcolor="#E4E4E4">Para rodar um mod, você precisa de um "carregador" (loader). Os dois principais são:</td>
+        </tr> 
+        </table>
+        <br/><br/><br/><br/><br/><br/><br/>
+        <table border="10" align="left" width="700">
+            <tr>
+                <th bgcolor="#E4E4E4">Loader</th>
+                <th bgcolor="#E4E4E4">Perfil</th>
+            </tr>
+            <tr>
+                <th bgcolor="#E4E4E4">Forge</th>
+                <td bgcolor="#E4E4E4">O mais antigo e robusto. Tem a maior biblioteca de mods clássicos e complexos.</td>
+            </tr>
+            <tr>
+                <th bgcolor="#E4E4E4">Fabric</th>
+                <td bgcolor="#E4E4E4">Mais moderno e leve. Focado em performance e atualizações rápidas para as versões novas.</td>
+            </tr>
+            <tr>
+                <th bgcolor="#E4E4E4">Quilt</th>
+                <td bgcolor="#E4E4E4">Uma ramificação do Fabric que busca ser ainda mais aberta e modular.</td>
+            </tr>
+        </table>
+        <br/><br/><br/>
+        <table align="left" border="1" width="900">
+            <tr>
+                <td bgcolor="#E4E4E4"><b>O Funcionamento Técnico</b></td>
+            </tr>
+            <tr>
+                 <td bgcolor="#E4E4E4">Diferente de uma simples substituição de arquivos, os loaders modernos usam técnicas de <b>manipulação de bytecode</b>. O <b>Forge</b>, por exemplo, utiliza um sistema baseado em eventos: o jogo avisa "estou prestes a gerar um bloco", e o mod responde "espere, use este meu bloco personalizado em vez disso". Já o <b>Fabric</b> e o <b>Quilt</b> utilizam uma tecnologia chamada Mixins, que literalmente costura o código do mod dentro do código original do jogo, o que explica por que eles costumam ser muito mais rápidos e leves.</td>
+    </tr>
+    <br/>
+    <table align="left" border="1" width="900">
+        <tr>
+            <td bgcolor="#E4E4E4"><b>Forge: A Biblioteca Monolítica</b></td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">O Forge é o loader mais antigo e robusto. Ele é considerado "monolítico" porque já vem com quase todas as ferramentas que um desenvolvedor precisa embutidas.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">• <b>Vantagem:</b> Facilita a criação de mods extremamente complexos que alteram a física ou a lógica de energia do jogo (como os mods de máquinas).</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">• <b>Desvantagem:</b> Por carregar tanta coisa "por baixo do capô", ele torna o tempo de inicialização do jogo bem mais lento, especialmente em computadores com menos memória RAM.</td>
+        </tr>
+        
+        <table align="left" border="1" width="900">
+            <tr>
+                <td bgcolor="#E4E4E4"><b>Fabric: A Estrutura Minimalista</b></td>
+            </tr> 
+            <tr>
+                <td bgcolor="#E4E4E4">O Fabric mudou o cenário ao propor o oposto: ele é apenas o esqueleto. Ele não vem com ferramentas de tradução de código prontas; o desenvolvedor precisa adicionar o <b>Fabric API</b> como um mod separado.</td>
+            </tr>
+            <tr>
+                <td bgcolor="#E4E4E4">• <b>Vantagem:</b> Ele é incrivelmente leve. Como o loader em si faz pouca coisa, o Minecraft abre quase tão rápido quanto a versão original (Vanilla). É a escolha favorita para quem quer focar em performance e otimização gráfica.</td>
+            </tr>   
+    </table>
+    <table align="left" border="1" width="900">
+        <tr>
+            <td bgcolor="#E4E4E4"><b>Quilt: A Evolução Modular</b></td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">O Quilt nasceu como uma ramificação (fork) do Fabric, criada por membros da própria comunidade que queriam mais liberdade.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4">• <b>Vantagem:</b> Ele é projetado para ser "amigável ao usuário". O grande trunfo do Quilt é a compatibilidade: ele possui uma camada chamada <b>Quilted Fabric API</b>, que permite que ele execute quase qualquer mod feito para o Fabric sem problemas, além de oferecer suas próprias funções exclusivas. É uma excelente escolha para quem quer modernidade sem perder o acesso aos mods já existentes.</td>
+        </tr>
+    </table>
+    <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+    <img align="right" width="700" src="midias/modpacks.jpg">
+    <h1>Modspacks e Shaders</h1>
+    <h2>Modpacks</h2>
+    <table align="left" border="1" width="900">
+        <tr>
+            <td bgcolor="#E4E4E4">Um <b>Modpack</b> não é apenas uma pasta cheia de mods; é um projeto de design de jogo. O criador de um pack (o pack developer) trabalha para que centenas de modificações funcionem em harmonia, evitando que o jogo trave ou que itens tenham receitas conflitantes.</td> 
+        <tr>
+            <td bgcolor="#E4E4E4">• <b>Progressão e Gating:</b> Muitos pacotes usam mods de "questing" para guiar o jogador. Em packs do tipo Expert, você pode ser impedido de criar uma ferramenta de ferro até que tenha dominado uma máquina de vapor específica. Isso cria um senso de conquista que o Minecraft original não possui.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4"><b>Kitchen Sink Packs:</b> São pacotes "vale-tudo", focados em liberdade total. Eles oferecem uma variedade enorme de caminhos (tecnologia, magia, exploração) sem forçar uma ordem específica. São ideais para quem quer testar tudo o que a comunidade produziu de uma só vez.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4"><b>Otimização de Recursos:</b> Modpacks profissionais incluem scripts que unificam os minérios. Por exemplo, se cinco mods adicionam "Cobre", o pack garante que apenas um tipo seja gerado no mundo, mantendo o inventário limpo e o processamento eficiente.</td>
+        </tr>
+    </table>
+    <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+     <img align="right" width="700" src="midias/shaders.jpg">
+    <h2>Shaders</h2>
+    <table align="left" border="1" width="900">
+        <tr>
+            <td bgcolor="#E4E4E4">Os <b>Shaders</b> são programas de pós-processamento que substituem o motor de renderização padrão do Minecraft por um sistema muito mais complexo, geralmente utilizando a linguagem <b>GLSL</b>. Eles transformam o visual estático em algo dinâmico e vivo.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4"><b>Iluminação Global e Sombras:</b> Os shaders calculam a trajetória da luz. Isso significa que cavernas ficam genuinamente escuras e a luz do sol filtra através das folhas das árvores (o famoso efeito God Rays), mudando de cor conforme o horário do dia.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4"><b>PBR (Physically Based Rendering):</b> Alguns shaders avançados suportam texturas PBR. Isso permite que os blocos tenham propriedades físicas reais: o metal reflete o céu, o ouro tem um brilho metálico profundo e a pedra parece ter relevo e rugosidade, reagindo à luz de forma diferente dependendo do ângulo.</td>
+        </tr>
+        <tr>
+            <td bgcolor="#E4E4E4"><b>Água e Atmosfera:</b> A água deixa de ser um bloco transparente para ter ondas, reflexos em tempo real e refração (o efeito de "quebra" visual quando você olha algo submerso). Além disso, efeitos como neblina volumétrica e nuvens 3D dão uma sensação de profundidade ao horizonte.</td>
+        </tr>
+        
+    </table>
+    <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+    <a href="index.html"><img align="left" src="midias/voltar.png"></a>
+    </div>
+</body>
+</html>
